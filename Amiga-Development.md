@@ -1,44 +1,71 @@
+### Development Forums
 [Amiga Coding](http://www.amigacoding.de/)  
 
-
-Development Articles
+### Development Articles  
 [AROS and 3D graphics](http://www.aros3d.org/joomla/index.php?option=com_content&view=article&id=10&Itemid=15)  
 
-AROS Development Documentation
-[AROS: What is the state of development tools for middle and advanced users? (dated June, 2012)](http://binarydoodles.ilcannocchiale.it/2012/06/28/technologies_aros_what_is_the.html)
+### AROS Development Documentation  
+[AROS: What is the state of development tools for middle and advanced users? (dated June, 2012)] (http://binarydoodles.ilcannocchiale.it/2012/06/28/technologies_aros_what_is_the.html)  
+[Developers Resources](http://aros.sourceforge.net/documentation/developers/index.php)  
+[AROS Developer Docs](https://en.wikibooks.org/wiki/Aros/Developer/Docs)  
+[Original Chip Set (OCS)](https://en.wikipedia.org/wiki/Original_Chip_Set)  
+[Enhanced Chip Set (ECS)](https://en.wikipedia.org/wiki/Amiga_Enhanced_Chip_Set)  
+[Advanced Graphics Architecture (AGA)](https://en.wikipedia.org/wiki/Amiga_Advanced_Graphics_Architecture)  
+[MOS Technology Agnus](https://en.wikipedia.org/wiki/MOS_Technology_Agnus)  
 
-[Developers Resources](http://aros.sourceforge.net/documentation/developers/index.php)
-[Original Chip Set (OCS)](https://en.wikipedia.org/wiki/Original_Chip_Set)
-[Enhanced Chip Set (ECS)](https://en.wikipedia.org/wiki/Amiga_Enhanced_Chip_Set)
-[Advanced Graphics Architecture (AGA)](https://en.wikipedia.org/wiki/Amiga_Advanced_Graphics_Architecture)
-[MOS Technology Agnus](https://en.wikipedia.org/wiki/MOS_Technology_Agnus)
-
-Development using Free Pascal
-[Free Pascal on Amiga, AROS and MorphOS](http://fpcamigawiki.alb42.de/index.php?title=Main_Page)
-[ALBs Blog - Free Pascal, AROS, Amiga, Lazarus](http://blog.alb42.de/)
-[Free Pascal User's Guide](http://www.freepascal.org/docs-html/user/user.html)
-[Specific implementations/changes for Free Pascal on Amiga systems](http://fpcaroswiki.alb42.de/index.php?title=Specifics)
-[Free Pascal AROS Trunk Status](http://fpcaroswiki.alb42.de/index.php?title=FPC_trunk_status)
-[Free Pascal AROS Libraries](http://fpcaroswiki.alb42.de/index.php?title=AROS_Libraries)
-[Free Pascal Amiga Library Units](http://fpcaroswiki.alb42.de/index.php?title=Library_units)
-[LCL Status (MUI?)](http://fpcaroswiki.alb42.de/index.php?title=LCL_status)
-[LCL Roadmap (fpGUI Status)](http://wiki.lazarus.freepascal.org/Roadmap)
-[LCL/fpGUI Interface](http://wiki.lazarus.freepascal.org/fpGUI_Interface)
+### Development using Free Pascal
+[Free Pascal on Amiga, AROS and MorphOS](http://fpcamigawiki.alb42.de/index.php?title=Main_Page)  
+[ALBs Blog - Free Pascal, AROS, Amiga, Lazarus](http://blog.alb42.de/)  
+[Free Pascal User's Guide](http://www.freepascal.org/docs-html/user/user.html)  
+[Specific implementations/changes for Free Pascal on Amiga systems](http://fpcaroswiki.alb42.de/index.php?title=Specifics)  
+[Free Pascal AROS Trunk Status](http://fpcaroswiki.alb42.de/index.php?title=FPC_trunk_status)  
+[Free Pascal AROS Libraries](http://fpcaroswiki.alb42.de/index.php?title=AROS_Libraries)  
+[Free Pascal Amiga Library Units](http://fpcaroswiki.alb42.de/index.php?title=Library_units)  
+[LCL Status (MUI?)](http://fpcaroswiki.alb42.de/index.php?title=LCL_status)  
+[LCL Roadmap (fpGUI Status)](http://wiki.lazarus.freepascal.org/Roadmap)  
+[LCL/fpGUI Interface](http://wiki.lazarus.freepascal.org/fpGUI_Interface)  
 [Free Pascal AROS Source Examples](http://fpcaroswiki.alb42.de/index.php?title=Source_Examples)
 [Free Pascal AROS Compatible Projects](http://fpcaroswiki.alb42.de/index.php?title=AROS_compatible_projects)
 
+### Development with LUA
+[AROS LUA Developer Docs](https://en.wikibooks.org/wiki/Aros/Developer/Docs/LUA)  
+[AmiLua](https://github.com/cahirwpz/AmiLua)  
 
-Source Code
-[Timberwolf, an AmigaOS version of Firefox](Timberwolf, an AmigaOS version of Firefox)
-[Odyssey Web Browser Public Source Code Repository](https://github.com/deadwood-pl/OdysseyWebBrowser)
+### Development Tools (Source Available)  
+[Free Pascal]()  
+[Lazarus]()  
+[MUIbase (relational database)](http://muibase.sourceforge.net/downloads_amiga)  
+[MUIBuilder](https://sourceforge.net/projects/muibuilder/)  
+[XAMOS (AMOS BASIC)](https://sourceforge.net/projects/xamos/)  
+[AMOS Sprite Bank Viewer](https://sourceforge.net/projects/arosamosabk/)  
+[ALVYN](http://alvyn.sourceforge.net/)
 
-Amiga Games
+### Development Tools (No Source Available)  
+[PortablE](http://cshandley.co.uk/portable/)  
+[sdlBasic](http://www.sdlbasic.altervista.org/main/)
+
+### Development Utilities (Source Available)  
+[Annotate (Text Editor)](http://www.onyxsoft.se/annotate.html)  
+[Murks!IDE](https://sourceforge.net/projects/murks-ide/)  
+
+### Commercial Development Tools  
+[Hollywood](http://www.hollywood-mal.com/)  
+[Hollywood HGui Documentation & Support](http://www.a-mc.biz/support/categories/hgui)  
+[Hollywood Librarys (AMC Creative Development)](http://www.a-mc.biz/_software/hollywood-libraries/)  
+[AppBuilder for Hollywood](http://www.a-mc.biz/_software/appbuilder/)  
+
+### Amiga Applications (Source Available)  
+[Timberwolf, an AmigaOS version of Firefox](Timberwolf, an AmigaOS version of Firefox)  
+[Odyssey Web Browser Public Source Code Repository](https://github.com/deadwood-pl/OdysseyWebBrowser)  
+
+### Amiga Games  
 [Generation AmigaX86 - AROS Games](https://generationaros.wordpress.com/category/aros-games/)  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
 
-AROS Distributions
-[AROS Vision](http://www.aros-platform.de/aros_vision.htm)
+### AROS Distributions  
+[AEROS](https://www.aeros-os.org/index.html)  
+[AROS Vision](http://www.aros-platform.de/aros_vision.htm)  
+
+### AROS Source Code  
+[AROS git Repository](http://repo.or.cz/AROS.git)  
+
+
