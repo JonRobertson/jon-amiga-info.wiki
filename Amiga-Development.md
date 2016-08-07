@@ -13,6 +13,9 @@
 [Advanced Graphics Architecture (AGA)](https://en.wikipedia.org/wiki/Amiga_Advanced_Graphics_Architecture)  
 [MOS Technology Agnus](https://en.wikipedia.org/wiki/MOS_Technology_Agnus)  
 
+### Source Examples  
+[Simple MP3-Player for AROS (MP3 related C samples in topic)](http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=9351&forum=2)  
+
 ### Development using Free Pascal
 [Free Pascal on Amiga, AROS and MorphOS](http://fpcamigawiki.alb42.de/index.php?title=Main_Page)  
 [ALBs Blog - Free Pascal, AROS, Amiga, Lazarus](http://blog.alb42.de/)  
@@ -29,7 +32,9 @@
 [Free Pascal AROS Source Examples](http://fpcaroswiki.alb42.de/index.php?title=Source_Examples)  
 [Free Pascal AROS Compatible Projects](http://fpcaroswiki.alb42.de/index.php?title=AROS_compatible_projects)  
 [Programs written in FPC for AROS (scroll down to section)](http://blog.alb42.de/fpc-aros/)  
-[Show Windows Program](http://blog.alb42.de/2013/01/02/show-windows-program/) [(ShowWindows.lha)](http://www.alb42.de/prgs/ShowWindows.lha)  
+
+### Lazaras LCL Components (Source Included)  
+[ATTabs](https://github.com/Alexey-T/ATTabs)  
 
 ### Development with LUA  
 [AROS LUA Developer Docs](https://en.wikibooks.org/wiki/Aros/Developer/Docs/LUA)  
@@ -51,6 +56,9 @@
 ### Development Utilities (Source Available)  
 [Annotate (Text Editor)](http://www.onyxsoft.se/annotate.html)  
 [Murks!IDE](https://sourceforge.net/projects/murks-ide/)  
+[Show Windows Program (blog post)](http://blog.alb42.de/2013/01/02/show-windows-program/) [(ShowWindows.lha)](http://www.alb42.de/prgs/ShowWindows.lha)  
+[AROS Debug View (blog post)](http://blog.alb42.de/programs/aros-debug-view/) [(AROSDebugView.lha)](http://www.alb42.de/prgs/AROSDebugView.lha)  
+[EdiSyn (blog post)](http://blog.alb42.de/programs/edisyn/) [(EdiSyn.lha)](https://home.alb42.de/EdiSyn_0.54.lha) [(Source)](https://github.com/alb42/fpc-tests/tree/master/lcl/SynEditTest)  
 
 ### Commercial Development Tools  
 [Hollywood](http://www.hollywood-mal.com/)  
