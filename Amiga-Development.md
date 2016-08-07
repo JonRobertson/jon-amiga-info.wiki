@@ -24,10 +24,14 @@
 [LCL Status (MUI?)](http://fpcaroswiki.alb42.de/index.php?title=LCL_status)  
 [LCL Roadmap (fpGUI Status)](http://wiki.lazarus.freepascal.org/Roadmap)  
 [LCL/fpGUI Interface](http://wiki.lazarus.freepascal.org/fpGUI_Interface)  
-[Free Pascal AROS Source Examples](http://fpcaroswiki.alb42.de/index.php?title=Source_Examples)
-[Free Pascal AROS Compatible Projects](http://fpcaroswiki.alb42.de/index.php?title=AROS_compatible_projects)
 
-### Development with LUA
+### Free Pascal Examples
+[Free Pascal AROS Source Examples](http://fpcaroswiki.alb42.de/index.php?title=Source_Examples)  
+[Free Pascal AROS Compatible Projects](http://fpcaroswiki.alb42.de/index.php?title=AROS_compatible_projects)  
+[Programs written in FPC for AROS (scroll down to section)](http://blog.alb42.de/fpc-aros/)  
+[Show Windows Program](http://blog.alb42.de/2013/01/02/show-windows-program/) [(ShowWindows.lha)](http://www.alb42.de/prgs/ShowWindows.lha)  
+
+### Development with LUA  
 [AROS LUA Developer Docs](https://en.wikibooks.org/wiki/Aros/Developer/Docs/LUA)  
 [AmiLua](https://github.com/cahirwpz/AmiLua)  
 
@@ -38,11 +42,11 @@
 [MUIBuilder](https://sourceforge.net/projects/muibuilder/)  
 [XAMOS (AMOS BASIC)](https://sourceforge.net/projects/xamos/)  
 [AMOS Sprite Bank Viewer](https://sourceforge.net/projects/arosamosabk/)  
-[ALVYN](http://alvyn.sourceforge.net/)
+[ALVYN](http://alvyn.sourceforge.net/)  
 
 ### Development Tools (No Source Available)  
 [PortablE](http://cshandley.co.uk/portable/)  
-[sdlBasic](http://www.sdlbasic.altervista.org/main/)
+[sdlBasic](http://www.sdlbasic.altervista.org/main/)  
 
 ### Development Utilities (Source Available)  
 [Annotate (Text Editor)](http://www.onyxsoft.se/annotate.html)  
@@ -54,9 +58,11 @@
 [Hollywood Librarys (AMC Creative Development)](http://www.a-mc.biz/_software/hollywood-libraries/)  
 [AppBuilder for Hollywood](http://www.a-mc.biz/_software/appbuilder/)  
 
+### AROS Applications (Source Available)
+[Odyssey Web Browser Public Source Code Repository](https://github.com/deadwood-pl/OdysseyWebBrowser)  
+
 ### Amiga Applications (Source Available)  
 [Timberwolf, an AmigaOS version of Firefox](Timberwolf, an AmigaOS version of Firefox)  
-[Odyssey Web Browser Public Source Code Repository](https://github.com/deadwood-pl/OdysseyWebBrowser)  
 
 ### Amiga Games  
 [Generation AmigaX86 - AROS Games](https://generationaros.wordpress.com/category/aros-games/)  
