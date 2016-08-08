@@ -6,3 +6,6 @@
 
 ### Podcasts  
 [AMIcast](http://amicast.ppa.pl/)  
+
+### AmigaOS  
+[Official AmigaOS 3.9 FAQ](http://www.gregdonner.org/os39faq/os39faq.html)  
