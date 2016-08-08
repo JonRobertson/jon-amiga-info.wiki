@@ -2,3 +2,4 @@
 [amiga-news](http://www.amiga-news.de/)  
 [AROSWorld](http://www.arosworld.org/)  
 [Hyperion Entertainment Message Boards](http://forum.hyperion-entertainment.biz/)  
+[My Classic Amiga Portal](http://s4.zetaboards.com/myclassicamigaportal/index/)  
