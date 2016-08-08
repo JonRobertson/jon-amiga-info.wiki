@@ -9,6 +9,7 @@
 
 ### AROS Development Documentation  
 [AROS: What is the state of development tools for middle and advanced users? (dated June, 2012)] (http://binarydoodles.ilcannocchiale.it/2012/06/28/technologies_aros_what_is_the.html)  
+[Developer Build System](https://en.wikibooks.org/wiki/Aros/Developer/BuildSystem)  
 [Developers Resources](http://aros.sourceforge.net/documentation/developers/index.php)  
 [AROS Developer Docs](https://en.wikibooks.org/wiki/Aros/Developer/Docs)  
 [Original Chip Set (OCS)](https://en.wikipedia.org/wiki/Original_Chip_Set)  
@@ -16,6 +17,7 @@
 [Advanced Graphics Architecture (AGA)](https://en.wikipedia.org/wiki/Amiga_Advanced_Graphics_Architecture)  
 [MOS Technology Agnus](https://en.wikipedia.org/wiki/MOS_Technology_Agnus)  
 [Reconstructing the Leftovers on the Amiga Kickstart 1.0 Disk](http://www.pagetable.com/?p=34) [extract-adf source](https://github.com/mist64/extract-adf)  
+[Porting Software](https://en.wikibooks.org/wiki/Aros/Developer/Porting_software)  
 
 ### Source Examples  
 [Simple MP3-Player for AROS (MP3 related C samples in topic)](http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=9351&forum=2)  
@@ -32,6 +34,7 @@
 [LCL Status (MUI?)](http://fpcaroswiki.alb42.de/index.php?title=LCL_status)  
 [LCL Roadmap (fpGUI Status)](http://wiki.lazarus.freepascal.org/Roadmap)  
 [LCL/fpGUI Interface](http://wiki.lazarus.freepascal.org/fpGUI_Interface)  
+[Free Pascal Code Conversion Guide](http://wiki.freepascal.org/Code_Conversion_Guide)  
 
 ### Free Pascal Examples
 [Free Pascal AROS Source Examples](http://fpcaroswiki.alb42.de/index.php?title=Source_Examples)  
@@ -74,6 +77,25 @@
 [Hollywood Librarys (AMC Creative Development)](http://www.a-mc.biz/_software/hollywood-libraries/)  
 [AppBuilder for Hollywood](http://www.a-mc.biz/_software/appbuilder/)  
 
+### SDL Development  
+[AROS SDL Developer](https://en.wikibooks.org/wiki/Aros/Developer/SDL)  
+[Free Pascal SDL Tutorial](http://www.freepascal-meets-sdl.net/chapter-1-introduction/)  
+[FPC and SDL wiki page](http://wiki.freepascal.org/FPC_and_SDL)  
+[JEDI-SDL Pascal headers for SDL](https://sourceforge.net/projects/jedi-sdl/)  
+[Pascal headers for SDL 2](https://github.com/ev1313/Pascal-SDL-2-Headers)  
+[libSDL]AROS library(http://archives.aros-exec.org/index.php?function=showfile&file=development/library/libsdl.a)  
+[SDL for AmigaOS 4.0](http://www.rcdrummond.net/sdl/)  
+
+### Amiga E
+[Amiga E v3.3a Compiler for The E Language](http://cshandley.co.uk/amigae/)  
+[A Begoinner's Guide to Amiga E](http://cshandley.co.uk/JasonHulance/)  
+
+### Development Libraries
+[LibWildMIDI](http://archives.aros-exec.org/index.php?function=showfile&file=development/library/libwildmidi.i386-aros.zip)  
+
+### Development Library Archives  
+[OS4Depot](http://os4depot.net/index.php?function=browse&cat=development/library&mode=flat&sort=filename)  
+
 ### m68k Development
 [AROS m68k DevPack (by deadwood)](http://download.aros3d.org/releases/AROS68kDevPack20160805.tar.gz)  
 
@@ -83,15 +105,13 @@
 ### Amiga Applications (Source Available)  
 [Timberwolf, an AmigaOS version of Firefox](Timberwolf, an AmigaOS version of Firefox)  
 
-
 ### Games to port / learn from / build on  
 [Text Elite](http://archives.aros-exec.org/index.php?function=showfile&file=game/strategy/text-elite.i386-aros.tar.bz2)  
+[SDL-Gweled](http://commodore.ninja/sdl-gweled-aros/) [(AROS port)](http://archives.aros-exec.org/?function=showfile&file=game/puzzle/sdlgweled.i386-aros.zip) [(source code)](http://archives.aros-exec.org/)  
 
-### AROS Distributions  
-[AEROS](https://www.aeros-os.org/index.html)  
-[AROS Vision](http://www.aros-platform.de/aros_vision.htm)  
-[AmigaSYS
+### Active Projects  
+[SDL2 for AmigaOS4](https://sourceforge.net/projects/sdl2-amigaos4/)  
+
 ### AROS Source Code  
 [AROS git Repository](http://repo.or.cz/AROS.git)  
-
 
