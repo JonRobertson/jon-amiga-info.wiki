@@ -8,6 +8,7 @@
 [Megaglest](http://archives.aros-exec.org/index.php?function=showfile&file=game/strategy/megaglest-3.5.2.i386-aros.zip) [source code](http://archives.aros-exec.org/index.php?function=showfile&file=game/strategy/megaglest-3.5.2.src-aros.tar.gz)  
 [Qonk](http://scratchpad.wikia.com/wiki/Qonk) [AROS port](http://archives.aros-exec.org/index.php?function=showfile&file=game/strategy/qonk.i386-aros.zip) [source code](http://scratchpad.wikia.com/wiki/Qonk)  
 [UFC Alien Invasion](http://ufoai.org/wiki/About) [AROS port](http://archives.aros-exec.org/index.php?function=showfile&file=game/strategy/ufoai-2.3.1.i386-aros.zip) [source code](http://ufoai.org/wiki/Getting_the_source)  
+[Fodquake](http://fodquake.net/) [(AROS port)](http://fodquake.net/files/)  
 
 ### Szilárd Biró (BSzili) AROS Game Ports  
 [Duke3dw](http://proasm.com/duke/duke3dw.html) [AROS port](http://archives.aros-exec.org/index.php?function=showfile&file=game/fps/duke3dw.i386-aros.lha) [forum discussion](http://aros-exec.org/modules/newbb/viewtopic.php?topic_id=6853)  
@@ -15,8 +16,8 @@
 [Alien vs Predator] [AROS port](http://archives.aros-exec.org/index.php?function=showfile&file=game/fps/avp.i386-aros.lha) [source code](https://app.assembla.com/spaces/AvP/trac_subversion_tool)  
 [Return to Castle Wolfenstein](https://en.wikipedia.org/wiki/Return_to_Castle_Wolfenstein) [AROS port](http://archives.aros-exec.org/index.php?function=showfile&file=game/fps/rtcw.i386-aros.lha) [forum discussion](http://aros-exec.org/modules/newbb/viewtopic.php?topic_id=6994)  
 [GLQuake] [AROS port](http://archives.aros-exec.org/?function=showfile&file=game/fps/glquake-sdl.i386-aros.lha) [source code](http://www.libsdl.org/projects/quake/src/sdlquake-1.0.9.tar.gz)  
-[]()  
-[]()  
+[Fuhquake](http://wiki.quakeworld.nu/FuhQuake) [(AROS port)](http://archives.aros-exec.org/?function=showfile&file=game/fps/fuhquake.i386-aros.lha) [(forum discussion)](http://aros-exec.org/modules/newbb/viewtopic.php?topic_id=6921)  
+[DarkPlaces (Quake client)](http://icculus.org/twilight/darkplaces/) [(AROS port)](http://archives.aros-exec.org/?function=showfile&file=game/fps/darkplaces.i386-aros.lha) [(forum discussion)](http://aros-exec.org/modules/newbb/viewtopic.php?topic_id=6941)  
 []()  
 []()  
 [Full List (pay attention to platform)](http://bszili.morphos.me/)  
