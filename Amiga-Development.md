@@ -15,6 +15,7 @@
 [Enhanced Chip Set (ECS)](https://en.wikipedia.org/wiki/Amiga_Enhanced_Chip_Set)  
 [Advanced Graphics Architecture (AGA)](https://en.wikipedia.org/wiki/Amiga_Advanced_Graphics_Architecture)  
 [MOS Technology Agnus](https://en.wikipedia.org/wiki/MOS_Technology_Agnus)  
+[Reconstructing the Leftovers on the Amiga Kickstart 1.0 Disk](http://www.pagetable.com/?p=34) [extract-adf source](https://github.com/mist64/extract-adf)  
 
 ### Source Examples  
 [Simple MP3-Player for AROS (MP3 related C samples in topic)](http://aros-exec.org/modules/newbb/viewtopic.php?viewmode=flat&type=&topic_id=9351&forum=2)  
