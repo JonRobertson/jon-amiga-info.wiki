@@ -44,9 +44,12 @@
 ### Development with LUA  
 [AROS LUA Developer Docs](https://en.wikibooks.org/wiki/Aros/Developer/Docs/LUA)  
 [AmiLua](https://github.com/cahirwpz/AmiLua)  
+[LUA Tutorial Directory](http://lua-users.org/wiki/TutorialDirectory)  
+[LUA syntax highlighting in Annotate 3 (how-to)](http://aros-exec.org/modules/newbb/viewtopic.php?post_id=68146#forumpost68146)  
 
 ### Development Tools (Source Available)  
 [Free Pascal]()  
+[FPC additional tools (by ALB42, nightlies)](http://home.alb42.de/fpcbinint/)  
 [Lazarus]()  
 [MUIbase (relational database)](http://muibase.sourceforge.net/downloads_amiga)  
 [MUIBuilder](https://sourceforge.net/projects/muibuilder/)  
@@ -71,19 +74,23 @@
 [Hollywood Librarys (AMC Creative Development)](http://www.a-mc.biz/_software/hollywood-libraries/)  
 [AppBuilder for Hollywood](http://www.a-mc.biz/_software/appbuilder/)  
 
+### m68k Development
+[AROS m68k DevPack (by deadwood)](http://download.aros3d.org/releases/AROS68kDevPack20160805.tar.gz)  
+
 ### AROS Applications (Source Available)
 [Odyssey Web Browser Public Source Code Repository](https://github.com/deadwood-pl/OdysseyWebBrowser)  
 
 ### Amiga Applications (Source Available)  
 [Timberwolf, an AmigaOS version of Firefox](Timberwolf, an AmigaOS version of Firefox)  
 
-### Amiga Games  
-[Generation AmigaX86 - AROS Games](https://generationaros.wordpress.com/category/aros-games/)  
+
+### Games to port / learn from / build on  
+[Text Elite](http://archives.aros-exec.org/index.php?function=showfile&file=game/strategy/text-elite.i386-aros.tar.bz2)  
 
 ### AROS Distributions  
 [AEROS](https://www.aeros-os.org/index.html)  
 [AROS Vision](http://www.aros-platform.de/aros_vision.htm)  
-
+[AmigaSYS
 ### AROS Source Code  
 [AROS git Repository](http://repo.or.cz/AROS.git)  
 
