@@ -1,5 +1,6 @@
 ### Amiga Gaming Websites  
 [AROS Playground](http://arosgamer.blogspot.it/)  
+[Open Amiga Game Database](https://oagd.net/)  
 [The Amiga Games Database](http://www.angusm.demon.co.uk/AGDB/AGDB.html)  
 
 ### Complete Emulation Packages
@@ -19,6 +20,9 @@
 [eGame](http://aminet.net/package/util/misc/eGame)  
 [EmuLa](http://www.a-mc.biz/2016/07/14/emula-latest-news/)  
 [IndieGO!](http://aros-broadway.de/indiego/)  
+
+### Emulation Websites  
+[Planet Emulation](http://www.planetemu.net/)  
 
 ### Current Games
 [GEMZ](http://www.a-mc.biz/games/gemz/)
@@ -46,6 +50,8 @@ FPCMines (by ALB42) [(http://blog.alb42.de/2015/02/27/attention-mine-field/)] [A
 ### Game Archives  
 [the aros archives](http://archives.aros-exec.org/index.php?function=browse&cat=game)  
 [Generation AmigaX86 - AROS Games](https://generationaros.wordpress.com/category/aros-games/)  
+[LemonAmiga](http://www.lemonamiga.com/)  
+[OldGames](http://www.oldgames.sk/en/)  
 
 ### Games to port / learn from / build on  
 [Text Elite](http://archives.aros-exec.org/index.php?function=showfile&file=game/strategy/text-elite.i386-aros.tar.bz2)  
