@@ -11,4 +11,6 @@
 [DemoParty](http://www.demoparty.net/)  
 [DemoZoo](https://demozoo.org/)  
 [Exotica](http://www.exotica.org.uk/wiki/Main_Page)  
+[old-skool.net Demos](http://demo-scene.com/demo.php)  
+[old-skool.net Demos - ADF Format](http://old-skool.net/demo.php3?zeiger=0)  
 [pouët.net](http://www.pouet.net/)  
