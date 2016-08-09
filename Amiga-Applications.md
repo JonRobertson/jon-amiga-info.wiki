@@ -5,6 +5,7 @@ GPmark [(AROS port)](http://archives.aros-exec.org/?function=showfile&file=utili
 [BoingIconBar]() [(AROS port)](http://archives.aros-exec.org/?function=showfile&file=utility/docky/boingiconbar1.0.i386-aros.lha) [(source code)](http://repo.or.cz/w/AROS.git/tree/HEAD:/workbench/tools/BoingIconBar)  
 [Directory Opus 5](https://sourceforge.net/projects/dopus5allamigas/)  
 [FolderSync2](http://aminet.net/package/util/cli/FolderSync2)  
+[TotalCommander](http://www.ghisler.com/download.htm)  
 
 ### Emulators  
 [DOSBox](http://cshandley.co.uk/runindosbox/#2_3)  
