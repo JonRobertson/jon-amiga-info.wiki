@@ -14,3 +14,9 @@
 [old-skool.net Demos](http://demo-scene.com/demo.php)  
 [old-skool.net Demos - ADF Format](http://old-skool.net/demo.php3?zeiger=0)  
 [pouët.net](http://www.pouet.net/)  
+
+### YouTube Videos of Demo Collections  
+[AMIGA 500 MUSIC COMPILATION - 3H OF NOSTALGIA - PART 1 + Original Files for Download](https://www.youtube.com/watch?v=_dfgOeg-lGs)  
+[DemoScene Amiga C64 electro music compilation (+6hrs) :)](https://www.youtube.com/watch?v=Va9BpjBL1Ic)  
+[The Perfect Amiga Game Music Compilation - Over 3 hours!](https://www.youtube.com/watch?v=PvSfqBJi0ss)  
+[Best Of Amiga Demos 1988](https://www.youtube.com/watch?v=cKy57re_6BY)  
