@@ -7,6 +7,7 @@
 [C64 Breadbin - Motherboard fix [ ASSY 250425 ], CBM 1984](https://www.youtube.com/watch?v=QpJuXCGr03w)  
 [C64 Repair 3 - Don't fear the black screen!](https://www.youtube.com/watch?v=4jndggJJ9QE)  
 [C64C Repair. CIA#2 and color RAM](https://www.youtube.com/watch?v=GIrqtztvqYE)  
+[C64Copy Central - The Commodore C64 Diagnostic Setup](http://ist.uwaterloo.ca/~schepers/diagnostic.html)  
 [Commodore 64 (C64) Black Screen Repair](https://www.youtube.com/watch?v=WG-2SB716-4)  
 [Commodore 64 (C64) CIA Problems](https://www.youtube.com/watch?v=pCVrXcHRbtg)  
 [Commodore 64 (C64) Graphical Corruption Repair](https://www.youtube.com/watch?v=DXRvCnmLj7A)  
@@ -35,3 +36,5 @@
 [Fixing Commodore 1541 Disk for Commodore 64](https://www.youtube.com/watch?v=eQeowVOyHZs)  
 [How_to_Repair_your_Commodore_1541](https://www.youtube.com/watch?v=VjBRDs2Hl3Q)  
 
+### Misc  
+[Troubleshooting Cables With Star Commander and MNIB/NIBTOOLS](http://ist.uwaterloo.ca/~schepers/trouble.html)  
