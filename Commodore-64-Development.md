@@ -2,6 +2,9 @@
 [Joe Forster's List of Useful documentations](http://sta.c64.org/docs.html)  
 [ZIP Archive of Joe Forster's Web Site (without software)](http://sta.c64.org/sta_c64_org.zip)  
 
+### Books on Programming / Technical Specifications / Hardware  
+[Commodore C64 Books(at archive.org)](https://archive.org/details/commodore_c64_books)  
+
 ### Joe Forster's Commodore Documentation  
 Memory, built-in functions  
 * [Memory map](http://sta.c64.org/cbm64mem.html)  
@@ -62,7 +65,10 @@ Sound
 Commodore 1541 drive documentations  
 * [Memory map](http://sta.c64.org/cbm1541mem.html)  
 
-### Tools for Commodore 8-bit programming
+### Debuggers  
+[ICU64](http://icu64.blogspot.com.au/) - From the author: "the hacking tool that provides real-time view and edit of the C64 internals"  
+
+### Tools for Commodore 8-bit programming (need to categorize)  
 ReLaunch64  
 C64 Program Studio  
 C64Studio  
@@ -71,3 +77,5 @@ Sublime Text
 64TASS  
 SpritePad  
 
+### Fun Stuff
+[The birth of a Paradroid]() - A journal kept by Andrew Braybrook while designing and coding Paradroid  
