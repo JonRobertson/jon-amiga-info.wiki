@@ -3,12 +3,14 @@
 
 ### Development Forums
 [Amiga Coding](http://www.amigacoding.de/)  
+[AROS-EXEC Development Forum](http://aros-exec.org/modules/newbb/viewforum.php?forum=2)  
 
-### Development Articles  
-[AROS and 3D graphics](http://www.aros3d.org/joomla/index.php?option=com_content&view=article&id=10&Itemid=15)  
+### Development Guides / Walk-throughs  
+[Amiga GUI Programming](http://wiki.amigaos.net/wiki/GUI_Programming)  
 
 ### AROS Development Documentation  
 [AROS: What is the state of development tools for middle and advanced users? (dated June, 2012)] (http://binarydoodles.ilcannocchiale.it/2012/06/28/technologies_aros_what_is_the.html)  
+[AROS and 3D graphics](http://www.aros3d.org/joomla/index.php?option=com_content&view=article&id=10&Itemid=15)  
 [Developer Build System](https://en.wikibooks.org/wiki/Aros/Developer/BuildSystem)  
 [Developers Resources](http://aros.sourceforge.net/documentation/developers/index.php)  
 [AROS Developer Docs](https://en.wikibooks.org/wiki/Aros/Developer/Docs)  
@@ -40,6 +42,7 @@
 [GetLazarus Learning Center](http://www.getlazarus.org/learn/)  
 
 ### Free Pascal Examples
+[CheckListView](http://www.amigacoding.de/index.php?topic=583.0)  
 [Free Pascal AROS Source Examples](http://fpcaroswiki.alb42.de/index.php?title=Source_Examples)  
 [Free Pascal AROS Compatible Projects](http://fpcaroswiki.alb42.de/index.php?title=AROS_compatible_projects)  
 [Programs written in FPC for AROS (scroll down to section)](http://blog.alb42.de/fpc-aros/)  
@@ -47,11 +50,26 @@
 ### Lazaras LCL Components (Source Included)  
 [ATTabs](https://github.com/Alexey-T/ATTabs)  
 
-### Configuring Lazarus  
+### Virtual Lazarus  
+[http://blog.alb42.de/virtual-lazarus/](http://blog.alb42.de/virtual-lazarus/)
+[http://blog.alb42.de/virtual-lazarus/#faq](http://blog.alb42.de/virtual-lazarus/#faq)  
+
+### Downloading & installing Lazarus  
 [Lazarus Home Page](http://www.lazarus-ide.org/)  
 [GetLazarus Initiative](http://www.getlazarus.org/)  
+[alb42's Experimental FPC Release Packages](https://home.alb42.de/fpcreleases/)  
+
+### Configuring GDB debugger for Lazarus  
 [GDB on OS X Mavericks or newer and Xcode 5 or newer](http://wiki.freepascal.org/GDB_on_OS_X_Mavericks_and_Xcode_5#Codesigning_gdb)  
+[Code signing the debugger](http://www.getlazarus.org/setup/macintosh/)
 [Debugger Setup](http://wiki.freepascal.org/Debugger_Setup)  
+
+### Advanced Lazarus Topics  
+[Accessing the interfaces directly](http://wiki.lazarus.freepascal.org/Accessing_the_Interfaces_directly)  
+[Adding a new interface](http://wiki.lazarus.freepascal.org/Adding_a_new_interface)  
+[Lazarus Custom Drawn Controls](http://wiki.freepascal.org/Lazarus_Custom_Drawn_Controls)
+[Lazarus Custom Drawn Interface](http://wiki.lazarus.freepascal.org/Custom_Drawn_Interface)  
+[LCL Internals](http://wiki.lazarus.freepascal.org/LCL_Internals)  
 
 ### Development with LUA  
 [AROS LUA Developer Docs](https://en.wikibooks.org/wiki/Aros/Developer/Docs/LUA)  
@@ -79,6 +97,9 @@
 [Show Windows Program (blog post)](http://blog.alb42.de/2013/01/02/show-windows-program/) [(ShowWindows.lha)](http://www.alb42.de/prgs/ShowWindows.lha)  
 [AROS Debug View (blog post)](http://blog.alb42.de/programs/aros-debug-view/) [(AROSDebugView.lha)](http://www.alb42.de/prgs/AROSDebugView.lha)  
 [EdiSyn (blog post)](http://blog.alb42.de/programs/edisyn/) [(EdiSyn.lha)](https://home.alb42.de/EdiSyn_0.54.lha) [(Source)](https://github.com/alb42/fpc-tests/tree/master/lcl/SynEditTest)  
+
+### Development Utilities (No Source Available)  
+[AROS Debug View](http://blog.alb42.de/programs/aros-debug-view/)  
 
 ### Commercial Development Tools  
 [Hollywood](http://www.hollywood-mal.com/)  
@@ -130,4 +151,7 @@
 [Old (and not recommended) way to brute-force gdb certificate issue](http://forum.lazarus.freepascal.org/index.php/topic,30713.msg195641.html#msg195641)  
 [How to restart taskgated](http://apple.stackexchange.com/questions/116707/how-do-i-start-taskgated-again) (possibly required when codesigning gdb)  
 [GDB Debugger Tips](http://wiki.freepascal.org/GDB_Debugger_Tips)  
+
+### Personal Amiga / AROS Development Sites / Blogs  
+[Someone's site](http://www.dusabledanslherbe.eu:8080/AROSPage/index.html)  
 
