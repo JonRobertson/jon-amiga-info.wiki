@@ -7,4 +7,5 @@
 ### AROS Distributions  
 [AEROS](https://www.aeros-os.org/index.html)  
 [AROS Vision](http://www.aros-platform.de/aros_vision.htm)  
+[icaros desktop](http://vmwaros.blogspot.com/)  
 
