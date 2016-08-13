@@ -5,6 +5,11 @@
 [Joe Forster's List of Useful GNU/Linux Software](http://sta.c64.org/linuxprg.html)  
 [Joe Forster's List of Useful Windows Software](http://sta.c64.org/winprg.html)  
 
+### Disk & Disk Transfer Utilities  
+[64Copy](http://ist.uwaterloo.ca/~schepers/personal.html)  
+[The Star Commander](http://sta.c64.org/sc.html)  
+
 ### Online File Archives  
+[Craig Bruce's ftp archive](http://csbruce.com/cbm/ftp/)  
 [Lemon64 Apps](http:///www.lemon64.com/apps/)  
 
