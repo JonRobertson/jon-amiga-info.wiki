@@ -36,6 +36,9 @@
 [LCL/fpGUI Interface](http://wiki.lazarus.freepascal.org/fpGUI_Interface)  
 [Free Pascal Code Conversion Guide](http://wiki.freepascal.org/Code_Conversion_Guide)  
 
+### Learning Free Pascal / Lazarus  
+[GetLazarus Learning Center](http://www.getlazarus.org/learn/)  
+
 ### Free Pascal Examples
 [Free Pascal AROS Source Examples](http://fpcaroswiki.alb42.de/index.php?title=Source_Examples)  
 [Free Pascal AROS Compatible Projects](http://fpcaroswiki.alb42.de/index.php?title=AROS_compatible_projects)  
@@ -43,6 +46,12 @@
 
 ### Lazaras LCL Components (Source Included)  
 [ATTabs](https://github.com/Alexey-T/ATTabs)  
+
+### Configuring Lazarus  
+[Lazarus Home Page](http://www.lazarus-ide.org/)  
+[GetLazarus Initiative](http://www.getlazarus.org/)  
+[GDB on OS X Mavericks or newer and Xcode 5 or newer](http://wiki.freepascal.org/GDB_on_OS_X_Mavericks_and_Xcode_5#Codesigning_gdb)  
+[Debugger Setup](http://wiki.freepascal.org/Debugger_Setup)  
 
 ### Development with LUA  
 [AROS LUA Developer Docs](https://en.wikibooks.org/wiki/Aros/Developer/Docs/LUA)  
@@ -114,4 +123,11 @@
 
 ### AROS Source Code  
 [AROS git Repository](http://repo.or.cz/AROS.git)  
+
+### Preparing a Mac for Amiga development
+[MacPorts Guide](https://guide.macports.org/)  
+[Invaluable page on installing gdb on Mac OS X](https://sourceware.org/gdb/wiki/BuildingOnDarwin)  
+[Old (and not recommended) way to brute-force gdb certificate issue](http://forum.lazarus.freepascal.org/index.php/topic,30713.msg195641.html#msg195641)  
+[How to restart taskgated](http://apple.stackexchange.com/questions/116707/how-do-i-start-taskgated-again) (possibly required when codesigning gdb)  
+[GDB Debugger Tips](http://wiki.freepascal.org/GDB_Debugger_Tips)  
 
