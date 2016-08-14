@@ -1,5 +1,6 @@
 ### Online Music Archives  
 [C64Audio.com](http://www.c64audio.com/)  
+[High Voltage SID Collection](http://hvsc.c64.org/)  
 [Lemon64 Music](http://www.lemon64.com/music/)  
 
 ### YouTube Videos of SID Collections  
