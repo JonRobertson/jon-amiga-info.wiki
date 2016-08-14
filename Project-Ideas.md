@@ -16,6 +16,8 @@ Is there a package manager, like apt-get, RPM, or NIX, currently being used for 
 
 As an extension to that, I'd love to see the aros-exec archives turned into something more like an app store.  The store could be built in such a way to allow apps to be purchased and developers paid, but the primary focus would be the management and deployment of all new software or software updates, including system components and automatically updating apps that users have previously installed.  Basically think of the Apple or Google Play app stores.  I think Ares Computers is working on something like this for the AEROS distro, but I'd like to see something implemented that would work for all AROS distributions and all platforms.  Not a small undertaking, to be sure...  
 
+[Nix script to build AmigaOS packages/applications](https://github.com/svanderburg/nix-amigaosenv)  
+
 ### git client  
 I've heard a few requests for a git client.  After a quick review of the git source code, that is a huge project.  
 [install from source](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git#Installing-from-Source).  
