@@ -1,6 +1,9 @@
 ### Wish Lists  
 [Power2People](https://power2people.org/projects/overview/)  
 
+### Amiga Programming Books Available Online For Free  
+[AmigaDOS Developer's Manual Revision 1](https://ia801707.us.archive.org/27/items/AmigaDOS_Developers_Manual_Revision_1_1985-08-27_Commodore/AmigaDOS_Developers_Manual_Revision_1_1985-08-27_Commodore.pdf)  
+
 ### Development Forums
 [Amiga Coding](http://www.amigacoding.de/)  
 [AROS-EXEC Development Forum](http://aros-exec.org/modules/newbb/viewforum.php?forum=2)  
@@ -154,4 +157,7 @@
 
 ### Personal Amiga / AROS Development Sites / Blogs  
 [Someone's site](http://www.dusabledanslherbe.eu:8080/AROSPage/index.html)  
+
+### Useful Advice  
+[Developing command-line utilities](http://sandervanderburg.blogspot.com/2015/06/developing-command-line-utilities.html)  
 
