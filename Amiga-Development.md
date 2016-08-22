@@ -5,7 +5,9 @@
 [AmigaDOS Developer's Manual Revision 1](https://ia801707.us.archive.org/27/items/AmigaDOS_Developers_Manual_Revision_1_1985-08-27_Commodore/AmigaDOS_Developers_Manual_Revision_1_1985-08-27_Commodore.pdf)  
 
 ### Development Blogs
-[mazze](http://www.mazze-online.de/aros/) 
+[Kalamatee's Blog](http://kalamatee.blogspot.com/)  
+[mazze](http://www.mazze-online.de/aros/)  
+[Meehow's bloggy](http://meehow.de/index.php/home/)  
 
 ### Development Forums
 [Amiga Coding](http://www.amigacoding.de/)  
@@ -94,7 +96,6 @@
 [ALVYN](http://alvyn.sourceforge.net/)  
 
 ### Development Tools (No Source Available)  
-[AmiCppDev](http://amidevcpp.amiga-world.de/index.php?HR_LANG=english) (Win32 IDE)  
 [PortablE](http://cshandley.co.uk/portable/)  
 [sdlBasic](http://www.sdlbasic.altervista.org/main/)  
 
