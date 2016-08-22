@@ -94,6 +94,7 @@
 [ALVYN](http://alvyn.sourceforge.net/)  
 
 ### Development Tools (No Source Available)  
+[AmiCppDev](http://amidevcpp.amiga-world.de/index.php?HR_LANG=english) (Win32 IDE)  
 [PortablE](http://cshandley.co.uk/portable/)  
 [sdlBasic](http://www.sdlbasic.altervista.org/main/)  
 
