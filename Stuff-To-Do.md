@@ -3,3 +3,8 @@ Download issues of [Commodore Free](http://www.commodorefree.com/)
 Download issues of [Transactor Magazine](http://ist.uwaterloo.ca/~schepers/transmag.html)  
 Download as much of [Joe Forster's](http://sta.c64.org/) useful software as possible (whatever is still online)  
 Download documentation from [C64Copy Central](http://ist.uwaterloo.ca/~schepers/download.html)  
+
+
+### Stuff to explore
+[http://www.reactos.org/download]  
+[FreeVMS QEMU VM images](http://www.freevms.net/article5.html)  
