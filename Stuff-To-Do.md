@@ -6,5 +6,5 @@ Download documentation from [C64Copy Central](http://ist.uwaterloo.ca/~schepers/
 
 
 ### Stuff to explore
-[http://www.reactos.org/download]  
+http://www.reactos.org/download  
 [FreeVMS QEMU VM images](http://www.freevms.net/article5.html)  
