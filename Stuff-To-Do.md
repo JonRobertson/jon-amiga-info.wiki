@@ -8,3 +8,6 @@ Download documentation from [C64Copy Central](http://ist.uwaterloo.ca/~schepers/
 ### Stuff to explore
 http://www.reactos.org/download  
 [FreeVMS QEMU VM images](http://www.freevms.net/article5.html)  
+
+### Linux   
+Figure out how to use rclone mount for Google Drive (file:///home/jonr/Downloads/rclone-v1.33-linux-386/README.html)  
