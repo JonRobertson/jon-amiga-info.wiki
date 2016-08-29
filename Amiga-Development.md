@@ -99,3 +99,8 @@ Pascal (Free Pascal)
 ### Text Editors for other platforms  
 [SciTE](http://www.scintilla.org/SciTE.html)  
 
+### Cross-Platform IDEs (with source)  
+[Code::Blocks](http://www.codeblocks.org/)  
+[CodeLite](http://codelite.org/)  
+
+
